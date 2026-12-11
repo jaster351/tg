@@ -1,0 +1,3 @@
+[submodule "upstream/telegram-web-a"]
+	path = upstream/telegram-web-a
+	url = https://github.com/Ajaxy/telegram-tt.git
